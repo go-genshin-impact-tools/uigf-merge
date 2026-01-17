@@ -1,0 +1,39 @@
+{
+    "info": {
+        "export_timestamp": 1766164666,
+        "export_app": "My Export",
+        "export_app_version": "0.0.1",
+        "version": "v4.1"
+    },
+    "hk4e": [
+        {
+            "uid": "123456789",
+            "timezone": 8,
+            "lang": "zh-cn",
+            "list": [
+                {
+                    "uigf_gacha_type": "100",
+                    "gacha_type": "100",
+                    "item_id": "14302",
+                    "count": "1",
+                    "time": "2022-08-06 19:52:17",
+                    "name": "讨龙英杰谭",
+                    "item_type": "武器",
+                    "rank_type": "3",
+                    "id": "1659783960001620425"
+                },
+                {
+                    "uigf_gacha_type": "100",
+                    "gacha_type": "100",
+                    "item_id": "11306",
+                    "count": "1",
+                    "time": "2022-08-06 19:52:17",
+                    "name": "飞天御剑",
+                    "item_type": "武器",
+                    "rank_type": "3",
+                    "id": "1659783960001620525"
+                }
+         ]
+        }
+    ]
+}
